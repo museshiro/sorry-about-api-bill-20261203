@@ -1,0 +1,1 @@
+I spun parallel subagents to compare hallucinations; the API bill now has its own subagent, and billing is frozen.
